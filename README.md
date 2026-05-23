@@ -109,12 +109,10 @@ const baotrongnh = {
 
 ## 🎯 Current Goals for 2026
 
-- 🚀 Master Advanced React Patterns & Performance Optimization
-- 🌐 Contribute to more Open Source projects
-- 📱 Build 3+ major full-stack projects
-- 🎨 Improve UI/UX design skills
-- 📚 Learn System Design & Architecture
-- 🤝 Collaborate with international developers
+- Achieved IELTS 7.0
+- Learn additional backend skills (Spring Boot and NestJS).
+- Achieving AWS certification
+- Improve UI/UX design skills
 
 <br/>
 
