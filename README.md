@@ -1,6 +1,6 @@
 <div align="center">
   <!-- Typing SVG -->
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&multiline=false&repeat=true&width=600&height=100&lines=Front-end+Developer+%F0%9F%92%BB;Creative+Designer+%F0%9F%8E%A8;Tech+Enthusiast+%F0%9F%9A%80;Building+Amazing+UIs+%E2%9C%A8" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&multiline=false&repeat=true&width=600&height=100&lines=Front-end+Developer+%F0%9F%92%BB;Back-end+Developer+%F0%9F%8E%A8;Photographer+%E2%9C%A8" alt="Typing SVG" /></a>
   
   <!-- Profile Views & Social Badges -->
   <p>
@@ -101,7 +101,7 @@ const baotrongnh = {
 
 <div align="center">
   
-  ![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=algolia)
+  ![Quote]("If it's gone, don't touch it.")
   
 </div>
 
