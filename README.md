@@ -97,16 +97,6 @@ const baotrongnh = {
 
 <br/>
 
-## 💭 Dev Quote
-
-<div align="center">
-  
-  "If it's gone, don't touch it."
-  
-</div>
-
-<br/>
-
 ## 🎯 Current Goals for 2026
 
 - Achieved IELTS 7.0
@@ -120,11 +110,11 @@ const baotrongnh = {
 
 <div align="center">
   
-  ### 💡 *"Code is like humor. When you have to explain it, it's bad."* – Cory House
+  ### 💡 *"If it's gone, don't touch it."* – Some Indian coder
   
   <br/>
   
-  **Thanks for visiting! Let's connect and build something amazing together! 🚀**
+  **Thanks for visiting! Let's connect and build something amazing together!**
   
   <!-- Footer Wave -->
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
