@@ -101,7 +101,7 @@ const baotrongnh = {
 
 <div align="center">
   
-  ![Quote]("If it's gone, don't touch it.")
+  "If it's gone, don't touch it."
   
 </div>
 
