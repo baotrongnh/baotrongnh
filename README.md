@@ -14,15 +14,15 @@
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/baotrongnh/baotrongnh/output/github-snake-dark.svg"
+    srcset="https://raw.githubusercontent.com/baotrongnh/baotrongnh/output/github-contribution-grid-snake-dark.svg"
   />
   <source
     media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/baotrongnh/baotrongnh/output/github-snake.svg"
+    srcset="https://raw.githubusercontent.com/baotrongnh/baotrongnh/output/github-contribution-grid-snake.svg"
   />
   <img
-    alt="github contribution snake"
-    src="https://raw.githubusercontent.com/baotrongnh/baotrongnh/output/github-snake.svg"
+    alt="Snake animation over GitHub contribution graph"
+    src="https://raw.githubusercontent.com/baotrongnh/baotrongnh/output/github-contribution-grid-snake.svg"
   />
 </picture>
 
