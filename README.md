@@ -1,6 +1,6 @@
 <div align="center">
   <!-- Typing SVG -->
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&multiline=false&repeat=true&width=600&height=100&lines=Front-end+Developer+%F0%9F%92%BB;Back-end+Developer+%F0%9F%8E%A8;Photographer+%E2%9C%A8" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&multiline=false&repeat=true&width=600&height=100&lines=Front-end+Developer;Back-end+Developer;Photographer" alt="Typing SVG" /></a>
   
   <!-- Profile Views & Social Badges -->
   <p>
@@ -32,7 +32,7 @@
 
 <br/>
 
-## 🚀 About Me
+## </About Me>
 
 ```typescript
 const baotrongnh = {
@@ -54,24 +54,24 @@ const baotrongnh = {
 
 <br/>
 
-## 💻 Tech Stack
+## </Tech Stack>
 
 <div align="center">
 
-### 🎨 Frontend
+## </Frontend>
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-### 🎨 Styling
+## </Styling>
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![SASS](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![Ant Design](https://img.shields.io/badge/Ant%20Design-0170FE?style=for-the-badge&logo=ant-design&logoColor=white)
 
-### 🛠️ Tools & Others
+## </Tools & Others>
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
@@ -79,7 +79,7 @@ const baotrongnh = {
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-### 💾 Backend & Languages
+## </Backend & Languages>
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
@@ -88,7 +88,7 @@ const baotrongnh = {
 
 <br/>
 
-## 🤝 Connect With Me
+## </Connect With Me>
 
 <div align="center">
   
@@ -101,9 +101,9 @@ const baotrongnh = {
 
 <br/>
 
-## 🎯 Current Goals for 2026
+## </Current Goals for 2026>
 
-- Achieved IELTS 7.0
+- Achieved IELTS 6.5
 - Learn additional backend skills (Spring Boot and NestJS).
 - Achieving AWS certification
 - Improve UI/UX design skills
@@ -114,7 +114,7 @@ const baotrongnh = {
 
 <div align="center">
   
-  ### 💡 *"If it's gone, don't touch it."* – Some Indian coder
+  ### *"If it's gone, don't touch it."* – Some Indian coder
   
   <br/>
   
